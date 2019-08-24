@@ -20,5 +20,5 @@ _斜体_
 <details>
   <summary>下拉</summary>
   
-  这里是下拉内显示的内容，记得先空一行
+  下拉内容，要先空一行
 </details>
