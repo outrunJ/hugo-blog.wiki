@@ -10,7 +10,7 @@
 
 [Github](https://github.com)
 
-![图片代替文字](https://avatars0.githubusercontent.com/u/8602026) {:height="100" width="100"}
+![图片代替文字](https://avatars0.githubusercontent.com/u/8602026)
 
 **粗体**
 _斜体_
