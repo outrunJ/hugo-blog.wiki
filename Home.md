@@ -3,7 +3,7 @@
 
 [Github](https://github.com)
 
-![图片代替文字](https://avatars0.githubusercontent.com/u/8602026=100x100) 
+![图片代替文字](https://avatars0.githubusercontent.com/u/8602026) 
 
 _要斜体的文字_
 **要加粗的文字**
